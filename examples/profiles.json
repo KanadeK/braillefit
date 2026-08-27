@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "profiles": [
+    {
+      "id": "display-40x9",
+      "name": "Example 40-cell by 9-line display",
+      "cells_per_line": 40,
+      "lines_per_page": 9
+    },
+    {
+      "id": "embossed-page-40x25",
+      "name": "Example 40-cell by 25-line page",
+      "cells_per_line": 40,
+      "lines_per_page": 25
+    }
+  ]
+}

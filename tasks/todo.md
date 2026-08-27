@@ -1,0 +1,23 @@
+# v0.1.0 task checklist
+
+- [x] Inventory local projects and memory to exclude duplicates.
+- [x] Research at least three different-domain candidates.
+- [x] Read and record at least five closest repository pages.
+- [x] Select BrailleFit and define its non-goals.
+- [x] Write the v0.1.0 specification and threat boundary.
+- [x] Add failing parser/profile/assessment tests.
+- [x] Implement the smallest core that passes them.
+- [x] Add failing CLI/report integration tests.
+- [x] Implement CLI, JSON, HTML, and exit semantics.
+- [x] Add real success, boundary, incompatible, and invalid examples.
+- [x] Add packaging, lockfile, README, license, CI, and Release configuration.
+- [x] Implement and pass `uv run python scripts/check.py`.
+- [x] Review final diff, fix findings, and rerun the gate.
+- [x] Move to and initialize `D:\我的\GitHub\braillefit` as an independent repository.
+- [ ] Commit with verified author and clean worktree.
+- [ ] Create public GitHub repository and push default branch.
+- [ ] Verify remote CI succeeds.
+- [ ] Create and verify `v0.1.0` tag and published Release assets.
+- [ ] Anonymously download, clean-install, and run the public asset.
+- [ ] Verify repository and Release without login.
+- [ ] Send the completion evidence through Gmail.
