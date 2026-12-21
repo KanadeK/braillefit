@@ -2,7 +2,7 @@
 
 [![CI](https://github.com/KanadeK/braillefit/actions/workflows/ci.yml/badge.svg)](https://github.com/KanadeK/braillefit/actions/workflows/ci.yml)
 [![Release](https://img.shields.io/github/v/release/KanadeK/braillefit)](https://github.com/KanadeK/braillefit/releases/latest)
-[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 
 **Know whether a finished BRF braille file fits each target layout before you print or transfer it.**
 
@@ -134,4 +134,4 @@ uv run --locked python scripts/check.py
 
 It checks formatting, lint, strict types, the dependency audit, all unit/integration/example tests, distribution builds, a clean wheel install, and the installed `braillefit` entry point on success, boundary, incompatibility, and invalid-input examples.
 
-See [the selection evidence](docs/research-and-selection.md), [the exact v0.1.0 specification](docs/spec.md), and [CONTRIBUTING.md](CONTRIBUTING.md). BrailleFit is available under the [MIT License](LICENSE).
+See [the selection evidence](docs/research-and-selection.md), [the exact v0.1.0 specification](docs/spec.md), and [CONTRIBUTING.md](CONTRIBUTING.md). BrailleFit is available under the [MITNC-1.0](LICENSE).
